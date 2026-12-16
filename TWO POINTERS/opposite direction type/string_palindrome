@@ -1,0 +1,12 @@
+# Check whether a string is a palindrome
+string = "abca"
+left = 0
+right = len(string)-1
+palindrome=True
+while(left<right):
+    if string[left]!=string[right]:
+        palindrome = False
+        break
+    left+=1
+    right-=1
+print(palindrome)

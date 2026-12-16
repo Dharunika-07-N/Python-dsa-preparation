@@ -1,0 +1,12 @@
+#  Find the First Non-Repeating Element
+arr = [4, 5, 1, 2, 1, 4, 5]
+
+freq = {}
+for i in arr:
+    if i in freq:
+        freq[i]+=1
+    else:
+        freq[i]=1
+for x , y in freq.items():
+    if y ==1:
+        print(x)

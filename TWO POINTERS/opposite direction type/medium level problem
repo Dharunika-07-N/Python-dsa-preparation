@@ -1,0 +1,18 @@
+#Squares of a Sorted Array
+arr = [-7, -3, 2, 3, 11]
+left = 0
+right = len(arr)-1
+res_arr = [0]*len(arr)
+k_largest = len(arr)-1
+
+while(left<=right):
+    if arr[left]**2>arr[right]**2:
+        res_arr[k_largest]=arr[left]**2
+        k_largest-=1
+        left+=1
+    else:
+        res_arr[k_largest]=arr[right]**2
+        k_largest-=1
+        right-=1
+    
+print(res_arr)

@@ -1,0 +1,14 @@
+# Two sum in sorted array
+arr = [1, 2, 4, 6, 8, 9]
+target = 10
+left = 0
+right = len(arr)-1
+while(left<right):
+    summ = arr[left]+arr[right]
+    if summ==target:
+        print(arr[left],arr[right])
+        break
+    elif summ<target:
+        left+=1
+    else:
+        right+=1

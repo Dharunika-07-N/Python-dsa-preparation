@@ -1,0 +1,5 @@
+arr = [1, 2, 4, 5]
+n = 5
+ac_sum = sum(arr)
+expected_sum = n*(n+1)//2
+print(expected_sum - ac_sum )
