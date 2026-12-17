@@ -1,0 +1,13 @@
+nums =[2,1,-1]
+total = sum(nums)
+left_sum = 0
+found = False
+for i in range(len(nums)):
+    right_sum = total - left_sum - nums[i]
+    
+    if right_sum == left_sum :
+        found = True
+        print(i)
+    left_sum += nums[i]
+if not found:
+    print("-1")
