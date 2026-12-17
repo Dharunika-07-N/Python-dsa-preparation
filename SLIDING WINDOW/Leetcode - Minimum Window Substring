@@ -1,0 +1,27 @@
+s = "ADOBECODEBANC"
+t = "ABC"
+need = {}
+sliding_window = {}
+have = 0
+left=0
+result = ""
+min_length = float('inf')
+for i in range(len(t)):
+    need[t[i]] = need.get(t[i],0)+1
+required = len(need)
+right = 0
+for right in range(len(s)):
+    sliding_window[s[right]] = sliding_window.get(s[right],0)+1
+    if s[right] in need and need[s[right]] == sliding_window[s[right]]:
+        have+=1
+    while have == required:
+        if (right - left +1) < min_length:
+            min_length = right-left+1
+            result = s[left:right+1]
+        if s[left] in need and need[s[left]]== sliding_window[s[left]]:
+            have-=1
+        sliding_window[s[left]]-=1
+        left+=1
+print(result)
+
+    
