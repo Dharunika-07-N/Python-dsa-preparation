@@ -1,0 +1,8 @@
+nums = [-3,2,-3,4,2]
+min_prefix = 0
+prefix_sum = 0
+for i in range(len(nums)):
+    prefix_sum += nums[i]
+    min_prefix = min(prefix_sum,min_prefix)
+print(1-min_prefix)
+    
