@@ -1,0 +1,11 @@
+meetings = [("A", 1, 8), ("B", 2, 3), ("C", 3, 5), ("D", 5, 7)]
+meetings.sort(key=lambda meeting: meeting[2])
+last_end = float('-inf')
+count = 0
+for meeting in meetings:
+    start = meeting[1]
+    end = meeting[2]
+    if start>= last_end:
+        count+=1
+        last_end = end
+print(count)
