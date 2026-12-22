@@ -1,0 +1,19 @@
+nums = [7,2,5,10,8] 
+k = 2
+left = max(nums)
+right = sum(nums)
+while left < right :
+    mid = (left+right)//2
+    current_sum = 0
+    no_of_subarray_parts = 1
+    for number in nums:
+        if current_sum + number > mid:
+            no_of_subarray_parts+=1
+            current_sum = number
+        else:
+            current_sum+=number
+    if no_of_subarray_parts > k:
+        left = mid + 1
+    else:
+        right = mid
+print(left)
