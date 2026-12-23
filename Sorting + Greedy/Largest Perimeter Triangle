@@ -1,0 +1,10 @@
+nums = [2,3,4,8]
+nums.sort()
+largest = nums[i]
+middle = nums[i-1]
+smallest = nums[i-2]
+if middle+smallest > largest:
+    print(middle+smallest+largest)
+
+print(0)
+        
