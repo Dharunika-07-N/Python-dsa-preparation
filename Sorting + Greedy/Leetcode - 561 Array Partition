@@ -1,0 +1,6 @@
+nums = [1,3,2,4]
+nums.sort()
+ans_value = 0
+for i in range(0,len(nums),2):
+    ans_value+=nums[i]
+print(ans_value)
